@@ -1,0 +1,180 @@
+@charset "UTF-8";
+body {
+    margin: 20px auto;
+    width: 1050px;
+background-color:#323B46;
+color: #c3d0df;
+background-image: url("../images/stones1.png");
+
+background-repeat: no-repeat;
+background-position: center;
+background-attachment: fixed;
+background-size: cover;
+text-align: center;}
+
+#textbox{
+    background-color:#252525 ;}
+
+header {
+    color: #e9f4ff;
+    font-size: 3em;
+    text-align: center;}
+
+h1{
+    font-size: 2em;
+    text-shadow: 0px 3px 5px;
+    box-shadow: 0px 3px 70%;
+    transition: 0.6s ease-in-out;}
+
+    /*Story title turns orange when mouse is over*/
+h1:hover{
+    color: rgb(237, 91, 47);
+    transition-delay: 0.1s;}
+h2 {
+    font-size: 2em;
+    font-family:Georgia, 'Times New Roman', Times, sans-serif;
+    text-shadow: 0px 3px 5px;
+    box-shadow: 0px 3px 70%;
+    transition: 0.6s ease-in-out;}
+
+   
+/*exposition header "inside a deep dungeon... glows blue with hover*/
+.bluetext:hover{
+    color:rgb(60, 222, 255);
+    transition-delay: 0.1s;}
+
+    h4{font-size: 2em;
+        transition: 0.6s ease-in-out;
+        color: rgb(237, 91, 47);
+    text-decoration: solid;
+    text-shadow: 0px 3px 5px;
+    box-shadow: 0px 3px 70%;
+    transition: 0.6s ease-in-out;}
+  
+    
+
+    
+
+.herophoto{ 
+    border:4px solid rgb(124, 124, 124);
+transition: 0.6s, ease-in-out;
+}
+
+div {margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+    /*fade in of orange border for image*/
+.herophoto:hover{
+    border: 4px solid rgb(237, 91, 47);
+ transition-delay: 0.1s;}
+
+
+
+
+
+aside{
+    background-color: #87929F;opacity: 90;
+    border-radius:20px ;
+    float: none;
+align-self: center;
+font-weight: bolder;
+font-style: italic;
+color: #141414;}
+
+aside a:link{
+    text-align: center;
+    line-height: 25px;
+    text-decoration: none;
+    color: #141414}  
+
+ /*link boxes glow when hovered over*/
+aside a:hover{
+    color: rgb(60, 222, 255);
+    text-decoration:underline;
+    transition:0.3s ease-in-out;}
+   
+aside a:visited {
+    color:#dfecee;
+    text-decoration:line-through;}
+
+    /*links turn orange when active*/
+aside a:active{
+ color: rgb(237, 91, 47);
+text-decoration: solid;}
+
+section{
+    border: 5px solid gray;
+    border-radius: 20px;
+    padding: 20px;
+    margin: 5px;
+    float:right;
+    width: 50%;}
+
+    
+
+    
+.audiobox 
+{
+opacity:60%;
+transition:0.6s ease-in-out;
+    margin-left: 350px;
+    margin-right: 350px;
+    margin-top: 700px;}
+
+/*audio box becomes more opaque when mouse hovers over*/
+.audiobox:hover 
+{
+opacity: 100%;
+transition-delay: 0.1s;
+margin-left: 350px;
+margin-right: 350px;
+margin-top: 700px;}
+
+
+
+
+    /*naviagtion box with links*/
+nav{width: 250px;
+    background-color: #9ba0a7;
+    opacity: 95%;
+border-radius: 8px;
+text-align: left;
+font-size: larger;
+margin-top: 30px;
+margin-left: 200px;}
+
+/*nav link states*/
+nav ul{list-style: none;}
+
+/* unvisited link */
+nav ul a:link {padding: 10px;
+    display: block;
+    text-align: center;
+text-decoration:none;
+color:#181818;
+font-size: 15px;
+font-weight:bolder;
+font-style: italic;}
+  
+  /* visited link */
+nav ul a:visited {
+    color:#313131;}
+  
+  /* mouse over link */
+nav ul a:hover {
+  background-color:#737373;
+    color:rgb(60, 222, 255);
+transition:0.6s ease-in-out; }
+  
+  /* selected link */
+nav ul a:active {
+   color: rgb(83, 9, 255);
+text-decoration: solid;}
+
+
+
+    /*copyright footer*/
+    footer{
+        clear: both;
+        text-align: center; }
